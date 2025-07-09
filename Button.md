@@ -1,6 +1,8 @@
 ## Button
 [Button Component](https://github.com/Fupaopaopaopao/compnents-lib/blob/main/src/app/components/button/index.tsx)  
 
+![Button](https://github.com/Fupaopaopaopao/compnents-lib/blob/main/public/btn.gif)
+
 As the very first component in this library, the Button serves as a way for me to revisit and reinforce my understanding of Tailwind CSS. While I’m already well-versed in vanilla CSS and React from past work experience, the complexity of Tailwind's utility class names still takes some time to get used to. Therefore, in designing this Button component, I intentionally incorporated a variety of animations and transitions to help familiarize myself with class naming in Tailwind.
 
 ### Ping Animation
