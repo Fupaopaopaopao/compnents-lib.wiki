@@ -14,3 +14,5 @@ npm install
 ```
 
 This wiki document every component in this LIB.
+
+- [Button](https://github.com/Fupaopaopaopao/compnents-lib/wiki/Button)
