@@ -46,8 +46,8 @@ It’s worth noting that `flex-1` allows an element to grow and fill the availab
 This differs from `flex-auto`, which respects the intrinsic size but still allows grow/shrink behavior within the container.
 
 ## Suggestions for Improvement
-
 Consider replacing the `paragraph` prop with `{children}` to allow greater flexibility and reusability of the component content.
+
 ---
 # Card
 实现卡片组件的目的是进一步了解Tailwind的样式使用方式以及了解如何通过Tailwind实现简单的动态效果。
