@@ -5,6 +5,8 @@
 
 The purpose of building this Card component is to further explore how to use Tailwind CSS utility classes effectively, as well as how to create simple interactive effects with Tailwind. See: [Card Component Code ](https://github.com/Fupaopaopaopao/compnents-lib/blob/main/src/app/components/card/index.tsx)
 
+![Card](https://github.com/Fupaopaopaopao/compnents-lib/blob/main/public/cd.gif)
+
 ## Card Hover Effects
 
 When hovering over the component, three main visual changes occur:
@@ -72,5 +74,5 @@ Consider replacing the `paragraph` prop with `{children}` to allow greater flexi
 ## 改进建议
 将文本`paragraph`的部分改进为`{children}`可以增加组件编辑自由度。
 
-![Card](https://github.com/Fupaopaopaopao/compnents-lib/blob/main/public/card.gif)
+
  
