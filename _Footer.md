@@ -1,1 +1,1 @@
-This project is only use for study!! There is no maintainale or reuseable at all!!!!
+This project is for study purposes only. It is not designed to be maintainable or reusable at all!!!!!!
